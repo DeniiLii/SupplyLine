@@ -88,6 +88,8 @@ python scripts/export_numbers.py
 
 Текст для озвучки видео: [docs/VIDEO_SCRIPT.md](docs/VIDEO_SCRIPT.md). Аналитика в Markdown: [docs/analytics/](docs/analytics/).
 
+Для новых участников команды: [docs/TEAM_NOTE.md](docs/TEAM_NOTE.md) (сопроводительная записка, PDF: [docs/TEAM_NOTE.pdf](docs/TEAM_NOTE.pdf)).
+
 ## Честность цифр
 
 - Каждый параметр помечен «Факт» (с источником и датой) или «Гипотеза».
